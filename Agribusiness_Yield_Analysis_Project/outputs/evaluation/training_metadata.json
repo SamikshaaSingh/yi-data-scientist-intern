@@ -1,0 +1,31 @@
+{
+  "best_model_name": "Gradient Boosting",
+  "train_years": [
+    2013,
+    2021
+  ],
+  "val_years": [
+    2022,
+    2023
+  ],
+  "test_years": [
+    2024,
+    2025
+  ],
+  "n_train_rows": 430,
+  "n_val_rows": 95,
+  "n_test_rows": 96,
+  "pi90_residual_quantiles": [
+    -0.2239,
+    0.3271
+  ],
+  "excluded_leakage_columns": [
+    "record_id",
+    "report_date",
+    "area_harvested_ha",
+    "production_tonnes",
+    "modal_price_inr_qtl",
+    "market_arrivals_tonnes",
+    "data_source_tag"
+  ]
+}

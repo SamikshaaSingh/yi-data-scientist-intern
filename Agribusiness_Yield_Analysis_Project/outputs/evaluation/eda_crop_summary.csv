@@ -1,0 +1,7 @@
+crop,season,n_obs,mean_yield_t_ha,std_yield_t_ha,median_yield_t_ha,mean_rain_mm,mean_price_inr_qtl
+Cotton,Kharif,111,1.268,0.279,1.308,882.333,7905.592
+Gram,Rabi,112,1.094,0.174,1.124,79.536,6475.235
+Rice,Kharif,112,1.903,0.645,1.906,888.022,2950.941
+Soybean,Kharif,112,1.134,0.263,1.182,874.371,5605.234
+Tur,Kharif,111,0.859,0.191,0.871,871.429,8969.805
+Wheat,Rabi,111,2.507,0.408,2.511,81.508,2892.143

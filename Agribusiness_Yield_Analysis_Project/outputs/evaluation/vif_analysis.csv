@@ -1,0 +1,9 @@
+feature,vif,r2_with_others
+avg_temp_c,15.194,0.9342
+max_temp_c,8.821,0.8866
+seasonal_rainfall_mm,5.532,0.8192
+soil_oc_pct,2.955,0.6616
+irrigation_coverage_pct,2.8,0.6429
+soil_ph,2.268,0.5591
+soil_n_kg_ha,1.474,0.3215
+fertilizer_kg_ha,1.296,0.2285

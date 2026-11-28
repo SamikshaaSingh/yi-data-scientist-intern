@@ -1,0 +1,14 @@
+{
+  "n_cleaned_rows": 669,
+  "years_covered": [
+    2012,
+    2025
+  ],
+  "n_districts": 8,
+  "n_crops": 6,
+  "overall_mean_yield_t_ha": 1.4605,
+  "overall_median_yield_t_ha": 1.2334,
+  "overall_std_yield_t_ha": 0.6735,
+  "max_vif_feature": "avg_temp_c",
+  "max_vif_value": 15.194
+}

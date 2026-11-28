@@ -1,0 +1,32 @@
+{
+  "raw_row_count": 680,
+  "raw_missing_cells": 98,
+  "exact_duplicates_removed": 6,
+  "conflicting_key_duplicates_removed": 2,
+  "unit_mismatch_rows_corrected": 3,
+  "domain_violations_nulled": {
+    "invalid_nonpositive_area_sown": 1,
+    "invalid_harvested_gt_sown": 1,
+    "invalid_soil_ph": 2,
+    "invalid_irrigation_pct": 1,
+    "invalid_max_temp": 1,
+    "invalid_negative_rainfall": 1
+  },
+  "yield_recovered_algebraically": 5,
+  "rows_excluded_unrecoverable_target": 3,
+  "covariate_values_imputed": {
+    "area_sown_ha": 1,
+    "seasonal_rainfall_mm": 19,
+    "max_temp_c": 1,
+    "soil_ph": 20,
+    "soil_n_kg_ha": 16,
+    "irrigation_coverage_pct": 1,
+    "fertilizer_kg_ha": 16,
+    "modal_price_inr_qtl": 14
+  },
+  "iqr_yield_outliers_flagged_and_preserved": 12,
+  "zscore_rainfall_outliers_flagged_and_preserved": 17,
+  "total_valid_climate_extremes_preserved": 23,
+  "cleaned_row_count": 669,
+  "cleaned_missing_cells": 0
+}

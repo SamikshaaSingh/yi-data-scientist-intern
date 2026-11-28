@@ -1,0 +1,21 @@
+{
+  "best_model": "Gradient Boosting",
+  "overall_test_metrics": {
+    "mae": 0.1215,
+    "mse": 0.0281,
+    "rmse": 0.1676,
+    "r2": 0.9483,
+    "mape_pct": 7.51
+  },
+  "baseline_test_metrics": {
+    "mae": 0.2028,
+    "mse": 0.0715,
+    "rmse": 0.2673,
+    "r2": 0.8685,
+    "mape_pct": 13.68
+  },
+  "rmse_reduction_vs_baseline_pct": 37.3,
+  "pi90_empirical_coverage_pct": 89.58,
+  "mean_residual_t_ha": 0.0303,
+  "std_residual_t_ha": 0.1658
+}

@@ -1,0 +1,9 @@
+district,n_obs,mean_yield_t_ha,mean_rain_mm,mean_irrigation_pct,mean_soil_oc_pct
+Akola,84,1.223,507.803,31.003,0.474
+Amravati,84,1.359,537.989,32.91,0.499
+Bhandara,84,1.572,771.234,63.063,0.683
+Chandrapur,83,1.501,701.458,44.42,0.595
+Nagpur,84,1.541,649.056,47.093,0.561
+Nashik,83,1.767,581.374,69.255,0.639
+Wardha,84,1.411,592.417,34.709,0.514
+Yavatmal,83,1.313,561.712,29.861,0.479

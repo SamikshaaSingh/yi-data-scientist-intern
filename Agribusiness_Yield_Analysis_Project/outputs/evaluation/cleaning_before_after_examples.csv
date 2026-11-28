@@ -1,0 +1,11 @@
+record_id,raw_district,clean_district,raw_crop,clean_crop,raw_season,clean_season,raw_date,clean_date,raw_yield_t_ha,clean_yield_t_ha,raw_soil_ph,clean_soil_ph,raw_area_sown_ha,clean_area_sown_ha
+SYN-0002,nagpur ,Nagpur,Soyabean,Soybean,Kharif,Kharif,2012-11-24,2012-11-24,1.1846,1.1846,7.45,7.45,202893.81,202893.81
+SYN-0003,nagpur ,Nagpur,Paddy,Rice,Kharif,Kharif,15/11/2012,2012-11-15,2.2816,2.2816,7.52,7.52,70556.32,70556.32
+SYN-0004,nagpur ,Nagpur,Arhar,Tur,Kharif,Kharif,2012-11-24,2012-11-24,0.8441,0.8441,7.37,7.37,53284.85,53284.85
+SYN-0006,Nagpur,Nagpur,Bengal Gram,Gram,Rabi,Rabi,2013-04-08,2013-04-08,1.0923,1.0923,7.73,7.73,68316.16,68316.16
+SYN-0008,Wardha,Wardha,Soyabean,Soybean,Kharif,Kharif,2012-11-17,2012-11-17,1.2281,1.2281,8.16,8.16,144425.09,144425.09
+SYN-0009,Wardha,Wardha,Paddy,Rice,Kharif,Kharif,2012-11-12,2012-11-12,2.0285,2.0285,7.85,7.85,68582.17,68582.17
+SYN-0010,Wardha,Wardha,Arhar,Tur,Kharif,Kharif,2012-11-15,2012-11-15,0.8564,0.8564,,7.87,53290.21,53290.21
+SYN-0012,Wardha,Wardha,Bengal Gram,Gram,Rabi,Rabi,2013-04-10,2013-04-10,0.9357,0.9357,7.92,7.92,70550.7,70550.7
+SYN-0013,Amraoti,Amravati,cotton ,Cotton,Kharif,Kharif,2012-11-21,2012-11-21,1.1201,1.1201,,7.95,163395.52,163395.52
+SYN-0014,Amraoti,Amravati,Soyabean,Soybean,Kharif,Kharif,2012-11-20,2012-11-20,1.1322,1.1322,7.71,7.71,183113.43,183113.43
